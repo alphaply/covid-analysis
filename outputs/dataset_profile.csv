@@ -1,0 +1,6 @@
+metric,value,description
+rows_after_basic_cleaning,860701,完成字段清洗和日期解析后进入处理流程的记录数
+valid_date_rows,860701,发表日期可解析的记录数
+duplicated_cord_uid_removed,3998,按 cord_uid 跨分块去重删除的重复记录数
+unique_papers_for_analysis,856703,最终用于统计和可视化的唯一论文数
+covid_related_papers,542277,标题或摘要命中 COVID-19/SARS-CoV-2 关键词的论文数
